@@ -3,9 +3,7 @@
 > Analyze, optimize, and compare AI prompts across multiple models — reduce token waste, energy consumption, and CO₂ emissions.
 
 **🚀 Live Demo:** [ai-sustainability-analyzer-q8lu.vercel.app](https://ai-sustainability-analyzer-q8lu.vercel.app)
-**📦 GitHub:** [github.com/Mandar0807/AI-Sustainability-Analyzer](https://github.com/Mandar0807/AI-Sustainability-Analyzer)
 
----
 
 ## 🎯 What It Does
 
